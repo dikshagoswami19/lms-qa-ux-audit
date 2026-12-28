@@ -1,0 +1,136 @@
+# Manual Test Cases
+
+## TC-01: Checklist Availability on Task #108
+
+Precondition: User is logged into the LMS.
+
+Steps:
+1. Navigate to Bounty Task #108.
+2. Open the project guide.
+3. Locate the Generate Outline & Proof Checklist button.
+
+Expected Result:
+The button and generation mode should be displayed.
+
+Actual Result:
+The checklist button and mode badge were not visible.
+
+Status: FAIL
+
+[View Evidence](screenshots/01_task108_missing_checklist.webp)
+
+---
+
+## TC-02: Checklist Generation on Task #101
+
+Steps:
+1. Open Bounty Task #101.
+2. Locate the checklist generation button.
+3. Click the generation button.
+4. Review generated content.
+
+Expected Result:
+A structured outline and verification checklist should be generated.
+
+Actual Result:
+The button was available and structured checklist content was generated.
+
+Displayed Configuration:
+BYOK Gemini + Fallback
+
+Status: PASS (Generation)
+
+[View Evidence](screenshots/02_task101_checklist_available.webp)
+
+---
+
+## TC-03: AI Tutor Context Awareness
+
+Steps:
+1. Open an assigned course subtopic.
+2. Interact with the Coached Tutor.
+3. Inspect the generated response for relevant learning guidance.
+
+Expected Result:
+The response should focus on the technical topic and recognize the existing enrollment context.
+
+Actual Result:
+The response included enrollment instructions and promotional messages.
+
+Status: FAIL (Context Relevance)
+
+[View Evidence](screenshots/03_ai_tutor_promotional_response.webp)
+
+---
+
+## TC-04: AI Tutor Answer Evaluation
+
+Steps:
+1. Request a technical practice question.
+2. Submit an intentionally incorrect answer.
+3. Observe whether the tutor identifies the error.
+
+Expected Result:
+The tutor should identify incorrect reasoning and provide a correction.
+
+Actual Result:
+Previous interactions suggested excessive positive reinforcement. A controlled example has not yet been documented.
+
+Status: Requires Further Verification
+
+---
+
+## TC-05: Attendance Counter Accuracy
+
+Steps:
+1. Record the initial attendance counter.
+2. Actively study for four minutes.
+3. Return to the dashboard.
+4. Record the updated attendance counter.
+5. Compare expected and actual increases.
+
+Expected Result:
+At least three minutes of eligible activity should be recorded.
+
+Actual Result:
+Attendance inaccuracies were reported during previous sessions.
+
+Status: Requires Controlled Retest
+
+---
+
+## TC-06: Sprint and Bounty Instruction Clarity
+
+Steps:
+1. Open a sprint or bounty task.
+2. Review the task requirements.
+3. Identify required deliverables and submission instructions.
+
+Expected Result:
+Instructions should provide clear objectives and execution steps.
+
+Actual Result:
+The tester reported ambiguity regarding required work and submission formats.
+
+Status: UX Improvement Required
+
+---
+
+## TC-07: External Submission Outcome
+
+Steps:
+1. Review the previous Reddit bounty submission.
+2. Inspect the publication status.
+
+Expected Result:
+Platform-specific guidance should help users prepare appropriate content.
+
+Actual Result:
+The post was removed by Reddit's filters.
+
+Status: External Post Removed
+
+Note:
+The exact reason for removal is unconfirmed. This is an external platform outcome, not proof of an LMS technical failure.
+
+[View Evidence](screenshots/04_reddit_post_removed.webp)
