@@ -37,19 +37,19 @@ The audit evaluates functional reliability, AI Tutor response quality, attendanc
 
 ### Missing Checklist Button – Task #108
 
-![Missing Checklist](screenshots/01_task108_missing_checklist.webp)
+![Missing Checklist](file:///C:/Users/Admin/OneDrive/Pictures/Screenshots%201/Screenshot%202026-12-28%20202654.png)
 
 ### Available Checklist Button – Task #101
 
-![Available Checklist](screenshots/02_task101_checklist_available.webp)
+![Available Checklist](file:///C:/Users/Admin/OneDrive/Pictures/Screenshots%201/Screenshot%202026-12-28%20202737.png)
 
 ### AI Tutor Promotional Response
 
-![AI Tutor Response](screenshots/03_ai_tutor_promotional_response.webp)
+![AI Tutor Response](file:///C:/Users/Admin/OneDrive/Pictures/Screenshots%201/Screenshot%202026-12-28%20202827.png)
 
 ### Reddit Post Removal
 
-![Reddit Post Removal](screenshots/04_reddit_post_removed.webp)
+![Reddit Post Removal](file:///C:/Users/Admin/OneDrive/Pictures/Screenshots%201/Screenshot%202026-12-27%20183416.png)
 
 ## Project Documentation
 
