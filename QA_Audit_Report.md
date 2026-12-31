@@ -1,113 +1,149 @@
-# Quality Assurance & UX Audit Report
+# Quality Assurance and User Experience Audit Report
 
 ## 1. Executive Summary
 
-A manual QA audit of the DBERT LMS was conducted to identify functional defects, evaluate AI Tutor behaviour, assess attendance tracking reliability, and identify user experience issues.
+This audit evaluates the functional reliability and usability of the DBERT LMS through manual testing and evidence-based observations.
 
-The audit identified a task-specific checklist availability issue, inappropriate enrollment prompts within the AI Tutor, reported attendance discrepancies, and unclear task execution guidelines.
+The primary findings concern checklist accessibility, AI Tutor response relevance, reported attendance inaccuracies, and ambiguity in task instructions.
 
-## 2. Testing Environment
+## 2. Testing Methodology
 
-| Parameter | Details |
-|---|---|
-| Tester | Diksha Goswami |
-| Date | 28 December 2026 |
-| Operating System | Windows 11 |
-| Browser | Google Chrome |
-| Platform | DBERT LMS |
-| Testing Type | Manual and Exploratory |
-| Bounty ID | 108 |
+The audit was conducted using an existing enrolled learner account on Windows 11 and Google Chrome.
 
-## 3. Checklist Generator Evaluation
+Testing methods included:
 
-### Task #108
+- Manual functional testing
+- Comparative interface testing
+- Exploratory testing
+- Expected versus actual result analysis
+- Screenshot-based documentation
+- Qualitative user experience evaluation
+
+## 3. Checklist Generator Testing
+
+### Task #108 - Initial Test
 
 Result: FAIL
 
-The Generate Outline & Proof Checklist button mentioned in the technical briefing was not available on the task guide page.
+The technical briefing instructed learners to click Generate Outline & Proof Checklist.
 
-No mode badge or explicit error message was displayed. Loading time could not be measured because the generation feature could not be initiated.
+However, the button was not visible during the initial inspection of Task #108.
+
+Expected Result:
+The generator button and mode badge should be displayed.
+
+Actual Result:
+The required button and mode badge were not visible.
+
+Loading Time: Not applicable.
+Error Message: No explicit error displayed.
 
 Evidence:
 
-![Task 108](screenshots/01_task108_missing_checklist.webp)
+![Task 108](%23Task108.png)
 
-### Comparative Test – Task #101
+### Task #101 - Comparative Test
 
-Result: PASS (Checklist Generation)
+Result: PASS
 
-The checklist generation button was available on Task #101 within the same browser and LMS session.
+The checklist generation feature was available on Task #101 within the same LMS session and browser.
 
-Displayed mode configuration:
+Displayed Mode Configuration:
 BYOK Gemini + Fallback
 
-Displayed engine:
+Displayed Engine:
 gemini-flash-lite-latest
 
-The generated checklist contained an outline, program fact card, technical questions, source gaps, verification steps, and disclosure requirements.
+Structured checklist output was successfully obtained. The output included an outline, program fact card, technical questions, source gaps, verification steps and disclosure requirements.
 
-Exact loading time and the actual generation backend were not independently verified.
+Exact generation latency and the actual backend used were not independently verified.
 
 Evidence:
 
-![Task 101](screenshots/02_task101_checklist_available.webp)
+![Task 101](%23Task101.png)
 
-## 4. AI Tutor Evaluation
+The comparison suggests a possible task-specific interface or configuration issue. The underlying technical cause has not been confirmed.
 
-The AI Tutor repeatedly provided enrollment-related promotional messages despite the tester already participating in the fellowship.
+## 4. Checklist Output Review
 
-Additional issues reported during learning interactions included:
+The generated checklist emphasizes:
 
-- Insufficient technical depth.
-- Vague explanations.
-- Unclear subtopic completion requirements.
+- Factual problem definition.
+- Reproducible testing procedures.
+- Expected versus observed results.
+- Evidence-supported recommendations.
+- Transparent assistance and affiliation disclosures.
+
+These principles were incorporated into the documentation of this audit.
+
+The generated program fact card and originality requirements were not independently verified and are not presented as audit findings.
+
+See: [Checklist Output Review](Checklist_Output.md)
+
+## 5. AI Tutor Testing
+
+Result: FAIL (Context Relevance)
+
+The AI Tutor provided enrollment-related promotional messages despite the tester already being enrolled.
+
+During previous learning interactions, the tester also observed:
+
+- Vague technical explanations.
+- Insufficient guidance regarding subtopic completion.
 - Excessive positive reinforcement.
-- Approval of incorrect or incomplete answers.
+- Positive evaluation of incomplete or incorrect answers.
 
-The attached evidence directly demonstrates an enrollment prompt. Other response quality observations require additional conversation examples for independent verification.
+The attached screenshot directly supports the enrollment prompt finding. The other reported response-quality issues require further controlled testing.
 
-Response latency and streaming behaviour were not formally measured.
+Response Latency: Not formally measured.
+Streaming Behaviour: Not formally evaluated.
 
 Evidence:
 
-![AI Tutor](screenshots/03_ai_tutor_promotional_response.webp)
+![AI Tutor](AI%20Tutor.png)
 
-## 5. Attendance Tracking
+## 6. Attendance Tracking
 
-The tester reported inconsistencies between active learning duration and recorded LMS attendance.
+Result: Reported Discrepancy
 
-This creates uncertainty regarding completion of the mandatory weekly learning requirements.
+The tester observed differences between the time spent actively studying on the LMS and the attendance recorded on the dashboard.
 
-The exact four-minute controlled test readings were not recorded. Therefore, the attendance issue remains a reported discrepancy requiring further reproduction and verification.
+This creates uncertainty regarding the mandatory weekly learning requirement.
 
-## 6. Sprint and Bounty Task Usability
+The exact before-and-after readings for a controlled four-minute attendance test were not documented.
 
-Several sprint and bounty instructions were difficult to interpret.
+Further testing is required to determine the magnitude, frequency and technical cause of this discrepancy.
 
-The tester experienced uncertainty regarding:
+## 7. Sprint and Bounty Task Usability
 
+The tester experienced difficulty interpreting:
+
+- Project objectives.
 - Required deliverables.
-- Task execution steps.
-- Original content versus AI-generated reference material.
-- External platform submission guidelines.
-- Final submission requirements.
+- Execution and submission steps.
+- The distinction between example content and original work.
+- External platform publication requirements.
 
-## 7. Reddit Submission Issue
+Clearer task descriptions and structured completion checklists would reduce confusion.
 
-A Reddit post prepared during a previous bounty activity was removed by Reddit's filters.
+## 8. External Posting Experience
 
-The post included program-related links and enrollment information.
+A previous Reddit post associated with a bounty activity was removed by Reddit's filters.
 
-The promotional nature of the content may have contributed to the removal, but the exact cause was not verified.
+The post contained fellowship-related information and enrollment links.
+
+The promotional nature of the content may have contributed to the removal, but the precise moderation reason is unconfirmed.
 
 Evidence:
 
-![Reddit Removal](screenshots/04_reddit_post_removed.webp)
+![Reddit Removal](Reddit.png)
 
-## 8. Audit Conclusion
+This is an external platform outcome and is not classified as a confirmed LMS software defect.
 
-The audit identified opportunities to improve checklist accessibility, AI Tutor relevance, attendance transparency, and task instruction clarity.
+## 9. Conclusion
 
-The findings should be used as constructive feedback to improve platform functionality and learner experience.
+The audit identified opportunities to improve interface consistency, AI Tutor relevance, attendance transparency and task instruction clarity.
 
-Further controlled testing is recommended for attendance accuracy, AI response evaluation, and response latency.
+Further controlled testing is recommended for AI response accuracy, streaming latency and attendance synchronization.
+
+All findings distinguish directly observed evidence from reported experiences requiring further verification.
